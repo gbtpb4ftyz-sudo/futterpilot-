@@ -108,7 +108,7 @@ function exportPDF(entries) {
 
     line(r.name, 18, true);
     line(r.group + (r.stage ? " / " + r.stage : ""));
-    line("Tieranzahl: " + r.count);
+  line(r.pdfModeLabel || "Tieranzahl: " + fmt(r.count));
     line("Gesamtmenge: " + fmt(sum(r) * r.count) + " kg", 14, true);
 
     y -= 15;
