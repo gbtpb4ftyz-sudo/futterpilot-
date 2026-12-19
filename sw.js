@@ -1,4 +1,4 @@
-const CACHE = "futterpilot-offline-v1";
+const CACHE = "futterpilot-offline-v2";
 
 const FILES = [
   "./index.html",
